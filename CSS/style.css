@@ -1,0 +1,406 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ebeb09;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* --- HEADER & NAVBAR --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #1af40a;
+    box-shadow: 0 2px 4px rgba(234, 234, 234, 0.1);
+}
+
+.header-logo {
+    height: 30px; /* Ukuran yang kecil, bisa disesuaikan */
+    width: auto; 
+    vertical-align: middle; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    padding: 10px 15px;
+    display: block;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #000000; /* KUNING ACCENT */
+}
+
+/* --- HERO BANNER --- */
+.hero-banner {
+    padding: 50px 5%;
+    text-align: center;
+    background-color: #ffffff; /* PASTEL YELLOW (Background kuning muda) */
+    margin-bottom: 20px;
+}
+
+.hero-banner h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.hero-banner p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.image-placeholder {
+    width: 100%;
+    max-width: 1360px;
+    height: 378px;
+    background-color: #ccc;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: #666;
+}
+
+/* --- HEADQUARTER --- */
+.headquarter {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.headquarter h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.locations {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.location-card {
+    text-align: center;
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #FFC300; /* Border kuning accent */
+    margin-bottom: 10px;
+    background-color: #fff;
+    display: inline-block;
+}
+
+/* --- MESSAGE US FORM --- */
+.message-us {
+    padding: 40px 5%;
+    background-color: #fff;
+}
+
+.message-us h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+}
+
+.form-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+    border: none;
+    padding: 0;
+}
+
+#contact-form {
+    flex: 1 1 50%; 
+    padding-right: 30px; 
+    min-width: 300px;
+}
+
+/* Kunci: Tata letak Sejajar */
+.form-group {
+    margin-bottom: 15px;
+    display: flex; 
+    align-items: center;
+}
+
+.form-group label {
+    font-weight: normal; 
+    width: 120px; 
+    flex-shrink: 0;
+    margin-right: 5px; 
+    text-align: left;
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]), 
+.form-group textarea {
+    flex-grow: 1; 
+    padding: 8px;
+    border: 1px solid #FFC300; /* Border input kuning accent */
+    border-radius: 2px; 
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Penyesuaian khusus untuk Jenis Kelamin */
+.gender-group {
+    align-items: center;
+}
+.radio-options {
+    display: flex;
+    gap: 15px;
+}
+.radio-options label {
+    width: auto; 
+    font-weight: normal;
+}
+
+/* Tombol Submit Lebar */
+.submit-button {
+    background-color: #FFFACD; /* Background tombol kuning muda */
+    color: #333;
+    padding: 10px 15px;
+    border: 1px solid #FFC300;
+    cursor: pointer;
+    width: 100%; 
+    border-radius: 2px;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #FFC300; /* Hover tombol kuning accent */
+    color: white;
+}
+
+/* Output Container yang Kotak */
+.output-container {
+    flex: 1 1 45%; 
+    padding: 15px;
+    background-color: #fff; 
+    border: 1px solid #FFC300; /* Border kotak kuning accent */
+    min-width: 250px;
+    margin-left: 15px;
+    line-height: 1.4;
+}
+#output-data p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+#current-time {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: right;
+    padding: 10px 5%;
+    background-color: #057a24;
+    color: white;
+    font-size: 12px;
+}
+
+/* ==================================== */
+/* --- PROFILE PAGE STYLES (profile.html) --- */
+/* ==================================== */
+
+.profile-content {
+    padding: 20px 5%;
+}
+
+/* Profile Banner */
+.profile-banner {
+    /* Gradient kuning muda pada banner */
+    background: linear-gradient(rgba(255, 195, 0, 0.7), rgba(255, 195, 0, 0.7)), url('placeholder-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    border-radius: 5px;
+}
+
+.profile-banner h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* About Company */
+.about-company {
+    margin-bottom: 40px;
+    padding: 20px 0;
+}
+
+.about-company h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.about-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.about-text {
+    flex: 2;
+    padding-right: 20px;
+}
+
+.about-image {
+    flex: 1;
+    height: 300px;
+    background-color: #FFFACD; /* Kuning muda */
+    border-radius: 5px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Vision and Mission */
+.vision-mission {
+    background-color: #FFFACD; /* Background kuning muda */
+    padding: 40px 0;
+    margin: 0 -5%; 
+}
+
+.vision-mission h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.vm-container {
+    display: flex;
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.vision-card, .mission-card {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-left: 5px solid #FFC300; /* Border kuning accent */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.vision-card h3, .mission-card h3 {
+    color: #FFC300; /* Aksen kuning accent */
+    margin-bottom: 15px;
+}
+
+.mission-card ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+
+/* --- RESPONSIVE DESIGN (Mobile View) --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+    nav ul li a {
+        text-align: center;
+        border-top: 1px solid #eee;
+    }
+    .image-placeholder {
+        height: 200px; 
+    }
+    .form-container {
+        flex-direction: column;
+    }
+    #contact-form {
+        padding-right: 0;
+        margin-bottom: 20px;
+    }
+    .output-container {
+        margin-left: 0;
+    }
+    /* Di mobile, form group kembali ke tumpukan (stacked) */
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .form-group label {
+        width: auto;
+        margin-bottom: 5px;
+    }
+    .radio-options {
+        margin-top: 5px;
+    }
+    .message-us h2 {
+        text-align: center;
+    }
+    /* Responsif untuk profile.html */
+    .profile-banner {
+        padding: 50px 10px;
+    }
+    .profile-banner h1 {
+        font-size: 32px;
+    }
+    .about-container {
+        flex-direction: column;
+    }
+    .about-text {
+        padding-right: 0;
+    }
+    .about-image {
+        order: -1; 
+        width: 100%;
+        height: 200px;
+        margin-bottom: 20px;
+    }
+    .vm-container {
+        flex-direction: column;
+    }
+}
+
+@keyframes scroll-left {
+    0% { transform: translateX(100%); } /* Mulai dari luar layar kanan */
+    100% { transform: translateX(-100%); } /* Berakhir di luar layar kiri */
+}
+
+/* Anda akan menambahkan ini ke file CSS Anda */
+.vision-mission-section {
+    padding: 80px 20px; /* Memberi ruang di sekitar konten */
+    text-align: center; /* Membuat teks rata tengah */
+    color: #333; /* Warna teks */
+    background-color: #ffffff; /* Latar belakang putih untuk kontras */
+}

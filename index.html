@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Logo_revou.png" alt="Logo RevoU" class="header-logo">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Our Profile</a></li>
+            <li><a href="#">Portofolio</a></li>
+            <li><a href="#message-us">Message Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="hero-banner">
+        <h1 id="greeting">Hi Harfi, Welcome To Website</h1>
+            <p>Ini adalah website latihan pertama</p>
+        <img src="https://storage.googleapis.com/danacita-website-v3-prd/website_v3/images/Biaya_bootcamp_RevoU_6.original.png" alt="Banner RevoU" class="image-placeholder">
+    </section>
+
+    <section class="vision-mission-section">
+    <h2>Visi</h2>
+    <p>Menjadi platform pendidikan terkemuka di Indonesia..</p>
+    <p>Menjembatani kesenjangan antara kebutuhan industri teknologi.</p>
+    <p>ketersediaan talenta teknologi terbaik di Indonesia.</p>
+    
+    <h2>Misi</h2>
+    <ul>
+        <li>Membekali murid dengan keterampilan yang benar-benar dibutuhkan oleh industri teknologi Indonesia saat ini.</li>
+        <li>Memberikan pelatihan yang relevan dan terkini agar lulusan dapat langsung berkontribusi di dunia kerja.</li>
+    </ul>
+    </section>
+
+    <section class="headquarter">
+        <h2>Our Headquarter</h2>
+        <div class="locations">
+            <div class="location-card">
+                <div class="circle"></div>
+                <p>Jakarta</p>
+            </div>
+            <div class="location-card">
+                <div class="circle"></div>
+                <p>Bandung</p>
+            </div>
+            <div class="location-card">
+                <div class="circle"></div>
+                <p>Surabaya</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="message-us" class="message-us">
+        <h2>Message Us</h2>
+        <div class="form-container">
+            <form id="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Nama :</label>
+                    <input type="text" id="name" name="name" placeholder="Nama" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="birth-date">Tanggal Lahir :</label>
+                    <input type="date" id="birth-date" name="birth-date" value="2023-04-02" required>
+                </div>
+                
+                <div class="form-group gender-group">
+                    <label>Jenis Kelamin :</label>
+                    <div class="radio-options">
+                        <input type="radio" id="male" name="gender" value="Laki-Laki" required>
+                        <label for="male">Laki-Laki</label>
+                        <input type="radio" id="female" name="gender" value="Perempuan">
+                        <label for="female">Perempuan</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Pesan :</label>
+                    <textarea id="message" name="message" placeholder="Pesan" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Submit</button>
+            </form>
+
+            <div class="output-container">
+                <p>Current time: <span id="current-time"></span></p>
+                <div id="output-data">
+                    <p>Nama:</p>
+                    <p>Tanggal Lahir:</p>
+                    <p>Jenis Kelamin:</p>
+                    <p>Pesan: </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created By Sopian Tsauri</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
